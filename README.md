@@ -4,7 +4,7 @@
 
 **Linux. Cloud. Automation. AI.**
 
-Complete index of **123 published tutorials and project guides** from [linuxsme.com](https://linuxsme.com/).
+Complete index of **124 published tutorials and project guides** from [linuxsme.com](https://linuxsme.com/).
 
 [![Website](https://img.shields.io/badge/Website-linuxsme.com-0ea5e9.svg)](https://linuxsme.com/)
 [![YouTube](https://img.shields.io/badge/YouTube-@linuxsme-ff0000.svg)](https://www.youtube.com/@linuxsme)
@@ -14,7 +14,7 @@ Complete index of **123 published tutorials and project guides** from [linuxsme.
 
 ## Contents
 
-- [Linux & System Administration](#linux--system-administration) - 31 posts
+- [Linux & System Administration](#linux--system-administration) - 32 posts
 - [Cloud & DevOps](#cloud--devops) - 16 posts
 - [Automation & Python](#automation--python) - 18 posts
 - [AI Engineering](#ai-engineering) - 38 posts
@@ -24,6 +24,7 @@ Complete index of **123 published tutorials and project guides** from [linuxsme.
 
 ## Linux & System Administration
 
+- [SSH Permission Denied (publickey) on Linux: Trace the Exact Key and Account](https://linuxsme.com/2026/12/31/ssh-permission-denied-publickey-linux/) - 2026-12-31
 - [Read-Only File System on Linux: Separate Mount Policy from Storage Failure](https://linuxsme.com/2026/12/30/linux-read-only-filesystem-safe-recovery/) - 2026-12-30
 - [No Space Left on Device with Free Disk Space: Find the Actual Application Limit](https://linuxsme.com/2026/12/29/linux-enospc-application-path-not-root/) - 2026-12-29
 - [semanage: Command Not Found on RHEL - Find the Correct Provider Before Installing](https://linuxsme.com/2026/12/28/rhel-semanage-command-not-found/) - 2026-12-28
