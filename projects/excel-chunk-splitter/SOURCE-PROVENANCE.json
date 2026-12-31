@@ -1,0 +1,100 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "excel-chunk-splitter",
+  "articles": [
+    {
+      "post_id": 898,
+      "title": "Excel File Too Big to Upload to ChatGPT? Split It with Python",
+      "url": "https://linuxsme.com/2026/12/22/split-large-excel-file-chatgpt-python/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/22/excel-splitter-v1/excel-chunk-splitter-1.2.2.zip",
+    "bytes": 44120,
+    "sha256": "0859477bd45636a5de214d9516d4a7d6df15ec8e6fdd6c02bce9291c3886891d",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "LICENSE",
+      "archive_path": "xlsx-splitter-1.2.2/LICENSE",
+      "bytes": 1065,
+      "sha256": "202833ada376342a803f657b7e2712ce934aa4d167c54f4a0487a3a9bf2d6e61"
+    },
+    {
+      "path": "requirements.txt",
+      "archive_path": "xlsx-splitter-1.2.2/requirements.txt",
+      "bytes": 16,
+      "sha256": "06d28d69e958deafb09f0a44fcae9b548f15e4debc14ebc39aad5f0934856fbf"
+    },
+    {
+      "path": "test_xlsxsplit.py",
+      "archive_path": "xlsx-splitter-1.2.2/test_xlsxsplit.py",
+      "bytes": 31313,
+      "sha256": "722277ee91b7d4c5ccee1b315a9b72546330e8087a1401348cfdf278e58c0439"
+    },
+    {
+      "path": "xlsxsplit/__init__.py",
+      "archive_path": "xlsx-splitter-1.2.2/xlsxsplit/__init__.py",
+      "bytes": 871,
+      "sha256": "63c0e3b9bab0db17815d97c390c73dac5b65a819f285bb564975553f78683c2b"
+    },
+    {
+      "path": "xlsxsplit/__main__.py",
+      "archive_path": "xlsx-splitter-1.2.2/xlsxsplit/__main__.py",
+      "bytes": 83,
+      "sha256": "e0930aeba5a3e2e2d94ca6c5fac4f72c0c4eb2be9bba283becf98e909091471c"
+    },
+    {
+      "path": "xlsxsplit/cli.py",
+      "archive_path": "xlsx-splitter-1.2.2/xlsxsplit/cli.py",
+      "bytes": 10051,
+      "sha256": "be81852aead52b4c09d79dcb5e9c7a03ded93f7d448c75e4a7bd2d394003acaa"
+    },
+    {
+      "path": "xlsxsplit/core.py",
+      "archive_path": "xlsx-splitter-1.2.2/xlsxsplit/core.py",
+      "bytes": 30981,
+      "sha256": "053ffb99b2c57f9caa6e3b2160d716732ea8ed3404ae9402501378ee140b2cbd"
+    },
+    {
+      "path": "xlsxsplit/gui.py",
+      "archive_path": "xlsx-splitter-1.2.2/xlsxsplit/gui.py",
+      "bytes": 19408,
+      "sha256": "7dd58e573ebb60eca90e100f479f9e05a9f435b901b5289bfb3676156f0289e6"
+    },
+    {
+      "path": "xlsxsplit/prompt.py",
+      "archive_path": "xlsx-splitter-1.2.2/xlsxsplit/prompt.py",
+      "bytes": 6372,
+      "sha256": "6b120943213d15bf0674b615664eaa552e09e3e58f48ee6f2c6f7a94ef53d922"
+    },
+    {
+      "path": "xlsxsplit/verify.py",
+      "archive_path": "xlsx-splitter-1.2.2/xlsxsplit/verify.py",
+      "bytes": 18132,
+      "sha256": "f699863de45b3b6d9d915a534043247c5b9475cfc7e0b7c937766d7204fa91cc"
+    },
+    {
+      "path": "xlsxsplit/writer.py",
+      "archive_path": "xlsx-splitter-1.2.2/xlsxsplit/writer.py",
+      "bytes": 17466,
+      "sha256": "ae2e4853e6dc1c9a23cfda2ad21e477ced657cf91e8ce91c073770cc7e636a3a"
+    }
+  ],
+  "excluded_archive_files": [
+    "xlsx-splitter-1.2.2/README.md"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "The original MIT `LICENSE` is preserved byte-for-byte."
+}

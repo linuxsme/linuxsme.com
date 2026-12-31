@@ -1,0 +1,110 @@
+﻿{
+  "terraform": {
+    "required_version": ">= 1.5.0, < 2.0.0",
+    "required_providers": {
+      "grafana": {
+        "source": "grafana/grafana",
+        "version": "= 5.3.0"
+      }
+    }
+  },
+  "variable": {
+    "sm_url": {
+      "type": "string",
+      "description": "Synthetic Monitoring API URL shown by your existing Grafana Cloud stack.",
+      "validation": [
+        {
+          "condition": "${can(regex(\"^https://synthetic-monitoring-api(-[a-z0-9]+)*\\\\.grafana\\\\.net/?$\", var.sm_url))}",
+          "error_message": "Use the HTTPS Synthetic Monitoring API endpoint supplied by Grafana Cloud."
+        }
+      ]
+    },
+    "monitor_enabled": {
+      "type": "bool",
+      "default": false,
+      "description": "Enable only after reviewing account usage and the Terraform plan."
+    }
+  },
+  "provider": {
+    "grafana": {
+      "sm_url": "${var.sm_url}",
+      "insecure_skip_verify": false
+    }
+  },
+  "data": {
+    "grafana_synthetic_monitoring_probes": {
+      "available": {
+        "filter_deprecated": true
+      }
+    }
+  },
+  "locals": {
+    "probe_names": ["northvirginia", "london", "mumbai", "singapore", "sydney"],
+    "normalized_probes": "${{ for name, probe_id in data.grafana_synthetic_monitoring_probes.available.probes : replace(replace(replace(lower(name), \" \", \"\"), \"-\", \"\"), \"_\", \"\") => probe_id }}",
+    "selected_probes": "${[for name in local.probe_names : lookup(local.normalized_probes, name, 0)]}"
+  },
+  "resource": {
+    "grafana_synthetic_monitoring_check": {
+      "linuxsme": {
+        "job": "linuxsme-global-uptime",
+        "target": "https://linuxsme.com/",
+        "enabled": "${var.monitor_enabled}",
+        "frequency": 1200000,
+        "timeout": 15000,
+        "probes": "${local.selected_probes}",
+        "basic_metrics_only": false,
+        "alert_sensitivity": "none",
+        "labels": {
+          "site": "linuxsme",
+          "purpose": "synthetic-uptime"
+        },
+        "settings": [
+          {
+            "http": [
+              {
+                "method": "GET",
+                "ip_version": "V4",
+                "no_follow_redirects": true,
+                "valid_status_codes": [200],
+                "fail_if_not_ssl": true,
+                "fail_if_body_not_matches_regexp": ["(?i)linuxsme"],
+                "headers": ["User-Agent: LinuxSME-Synthetic-Uptime/1.0"],
+                "tls_config": [
+                  {
+                    "insecure_skip_verify": false,
+                    "server_name": "linuxsme.com"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "lifecycle": {
+          "prevent_destroy": true,
+          "precondition": [
+            {
+              "condition": "${length(toset(local.selected_probes)) == 5 && alltrue([for probe_id in local.selected_probes : probe_id > 0])}",
+              "error_message": "All five distinct requested public probe locations must exist. Do not substitute locations silently."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "output": {
+    "check_id": {
+      "value": "${grafana_synthetic_monitoring_check.linuxsme.id}"
+    },
+    "monitor_enabled": {
+      "value": "${grafana_synthetic_monitoring_check.linuxsme.enabled}"
+    },
+    "probe_locations": {
+      "value": "${local.probe_names}"
+    },
+    "available_probe_names": {
+      "value": "${sort(keys(data.grafana_synthetic_monitoring_probes.available.probes))}"
+    }
+  }
+}
+
+

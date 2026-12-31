@@ -1,0 +1,83 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "youtube-publisher-reference",
+  "articles": [
+    {
+      "post_id": 939,
+      "title": "Auto-Upload Generated Videos to YouTube with Python: OAuth, SEO and Safe Scheduling",
+      "url": "https://linuxsme.com/2026/12/30/auto-upload-generated-videos-youtube-python-oauth/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/30/youtube-auto-publish-v1/linuxsme-youtube-publisher-v1.zip",
+    "bytes": 18428,
+    "sha256": "dc65e3963c523b2c02728dd70142244cf03de8fd2a18bf9b6fd73fcef60660d6",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "enqueue_job.py",
+      "archive_path": "linuxsme-youtube-publisher-v1/enqueue_job.py",
+      "bytes": 1915,
+      "sha256": "ae108c2e80cd4ab03cfe562fdfe50b2c5b440e3eb584b4ae9db986f84d9809fb"
+    },
+    {
+      "path": "example.manifest.json",
+      "archive_path": "linuxsme-youtube-publisher-v1/example.manifest.json",
+      "bytes": 936,
+      "sha256": "b98a242a8b0d592a5c3ddece310919d3f213fb889e89d9ea7a1bc317328b9126"
+    },
+    {
+      "path": "install-task.ps1",
+      "archive_path": "linuxsme-youtube-publisher-v1/install-task.ps1",
+      "bytes": 2270,
+      "sha256": "1be182cadb8a07a75ede955b65b13ee1972c403620390c188cc31c69122148f8"
+    },
+    {
+      "path": "LICENSE",
+      "archive_path": "linuxsme-youtube-publisher-v1/LICENSE",
+      "bytes": 1086,
+      "sha256": "3be0471d7ecbe7b2dddc663e4285dd15ee0e22e5edb46c6e194af705c150c8e6"
+    },
+    {
+      "path": "requirements.txt",
+      "archive_path": "linuxsme-youtube-publisher-v1/requirements.txt",
+      "bytes": 114,
+      "sha256": "0ce9f4e304f04055aeac779af89a77de13f0ba60863f17f830a4ae46d1db08c8"
+    },
+    {
+      "path": "test_enqueue.py",
+      "archive_path": "linuxsme-youtube-publisher-v1/test_enqueue.py",
+      "bytes": 1690,
+      "sha256": "85c2c3d1ce86d9a065be5b042831ba7b96e707e1be6372ca06da8aabcfd5df46"
+    },
+    {
+      "path": "test_publisher.py",
+      "archive_path": "linuxsme-youtube-publisher-v1/test_publisher.py",
+      "bytes": 10880,
+      "sha256": "0906890978866db54d833de4045ee1400714ed65db3a11ae0e0adf29080294a3"
+    },
+    {
+      "path": "youtube_publisher.py",
+      "archive_path": "linuxsme-youtube-publisher-v1/youtube_publisher.py",
+      "bytes": 21447,
+      "sha256": "d207c8d07e38ccee29226ea805683fb79c66736adda86042a8f56ad857a64de5"
+    }
+  ],
+  "excluded_archive_files": [
+    "linuxsme-youtube-publisher-v1/README.md",
+    "linuxsme-youtube-publisher-v1/TESTING.md"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "The original MIT `LICENSE` is retained byte-for-byte."
+}

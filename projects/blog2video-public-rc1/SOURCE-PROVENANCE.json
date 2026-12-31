@@ -1,0 +1,94 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "blog2video-public-rc1",
+  "articles": [
+    {
+      "post_id": 813,
+      "title": "blog2video: Convert Technical Blog Posts into 1080p Tutorials with Python",
+      "url": "https://linuxsme.com/2026/12/14/blog2video-python-blog-to-video-tutorial/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/projects/2026/12/14/blog2video-v1/blog2video-1.0.0-rc1.zip",
+    "bytes": 49035,
+    "sha256": "a48869369d5ae00723eaa80b0192d8c4ded8039b910b1efd982835bbba1da2c7",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "main.py",
+      "archive_path": "blog2video/main.py",
+      "bytes": 5342,
+      "sha256": "2fbab3f32e4f671cc61b001eb5793c5f41d5f8c6e1d1e34e980fdc4ac53f0ceb"
+    },
+    {
+      "path": "parser.py",
+      "archive_path": "blog2video/parser.py",
+      "bytes": 9614,
+      "sha256": "50e9f04c674c872ef67a723890bcdee11ed1090b0f0b45c309ad70a80b8ed91f"
+    },
+    {
+      "path": "renderer.py",
+      "archive_path": "blog2video/renderer.py",
+      "bytes": 6399,
+      "sha256": "63c0962afb639b8f7946ba36b011a5fc49c4203a30fca0238e2e0ca0b9592f42"
+    },
+    {
+      "path": "builder.py",
+      "archive_path": "blog2video/builder.py",
+      "bytes": 12005,
+      "sha256": "35a978171cfad6c1bb284c52c8f928d95c4ab3595f3c92efb474b4c041cb08ed"
+    },
+    {
+      "path": "requirements.txt",
+      "archive_path": "blog2video/requirements.txt",
+      "bytes": 80,
+      "sha256": "1bbc7f91ca1a70382a16f43a9145d7b11934142de6844b64226a060bc821d534"
+    },
+    {
+      "path": "requirements-youtube.txt",
+      "archive_path": "blog2video/requirements-youtube.txt",
+      "bytes": 64,
+      "sha256": "74d4245f4e4ae774e0c4bce23b50a26da73a5dd4f4161b1516023bd0afaa8bb6"
+    },
+    {
+      "path": "LICENSE",
+      "archive_path": "blog2video/LICENSE",
+      "bytes": 1045,
+      "sha256": "be327fe882fffd94d43887546608040de52613f19c4f4c64e6593f301efc85a2"
+    },
+    {
+      "path": "example.html",
+      "archive_path": "blog2video/example.html",
+      "bytes": 541,
+      "sha256": "167cb050db40eef20cc97cc726c2e64ee5fb7732e5c177a9442e3ca03d4f79e7"
+    },
+    {
+      "path": "smoke_test.py",
+      "archive_path": "blog2video/smoke_test.py",
+      "bytes": 1875,
+      "sha256": "3d7fd63fec306076b0edbd05bb8af3c02c3b35ac132eb1cfdc7d8655a98401be"
+    },
+    {
+      "path": "test_release.py",
+      "archive_path": "blog2video/test_release.py",
+      "bytes": 2415,
+      "sha256": "8abed3bdc514be0dd30ac2b7a1decd589a57e48a158a5050aaf644614339c2c9"
+    }
+  ],
+  "excluded_archive_files": [
+    "blog2video/README.md"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "Original MIT `LICENSE` retained. FFmpeg, fonts and dependencies keep their own terms."
+}

@@ -1,0 +1,82 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "context-engineering-offline-lab",
+  "articles": [
+    {
+      "post_id": 586,
+      "title": "Context Engineering Part 7: Build a Local Retrieval Baseline with SQLite FTS5",
+      "url": "https://linuxsme.com/2026/12/10/context-engineering-local-retrieval-sqlite-fts5-part-7/"
+    },
+    {
+      "post_id": 587,
+      "title": "Context Engineering Part 8: Filter, Rerank, and Preserve Evidence Dependencies",
+      "url": "https://linuxsme.com/2026/12/11/context-engineering-filter-rerank-evidence-dependencies-part-8/"
+    },
+    {
+      "post_id": 588,
+      "title": "Context Engineering Part 9: Build User-Controlled Memory with Expiry and Correction",
+      "url": "https://linuxsme.com/2026/12/12/context-engineering-memory-expiry-correction-deletion-part-9/"
+    },
+    {
+      "post_id": 589,
+      "title": "Context Engineering Part 10: Checkpoint Conversation History Without Inventing Facts",
+      "url": "https://linuxsme.com/2026/12/13/context-engineering-conversation-checkpoints-recovery-part-10/"
+    },
+    {
+      "post_id": 590,
+      "title": "Context Engineering Part 11: MCP-Ready Tool Schemas and Least-Privilege Dispatch",
+      "url": "https://linuxsme.com/2026/12/14/context-engineering-mcp-tool-schemas-trusted-dispatch-part-11/"
+    },
+    {
+      "post_id": 591,
+      "title": "Context Engineering Part 12: Build a RAG Pipeline with an Offline Extractive Baseline",
+      "url": "https://linuxsme.com/2026/12/23/context-engineering-rag-pipeline-offline-extractive-baseline-part-12/"
+    },
+    {
+      "post_id": 592,
+      "title": "Context Engineering Part 13: Evaluate Retrieval Quality and Safety Regressions",
+      "url": "https://linuxsme.com/2026/12/24/context-engineering-retrieval-evaluation-safety-regressions-part-13/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/context-series-batch-v1/context-lab-v1.zip",
+    "bytes": 8047,
+    "sha256": "66f6b3ec6c78d54c58550d8ae7065141ce0bf0d1988dea6edacddd2f9a6d00c7",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "context_lab.py",
+      "archive_path": "context-lab/context_lab.py",
+      "bytes": 11954,
+      "sha256": "4f78f54a62bdd638e1c10bb80a7eebec5f1d511b127e6cb3cb35ce0ba7871aa0"
+    },
+    {
+      "path": "test_context_lab.py",
+      "archive_path": "context-lab/test_context_lab.py",
+      "bytes": 5647,
+      "sha256": "98bb219901b3ac3cb21728cf8e8a4c3b51f570d185ea08fb469ef88eabd661ea"
+    },
+    {
+      "path": "LICENSE",
+      "archive_path": "context-lab/LICENSE",
+      "bytes": 1066,
+      "sha256": "d0e285c33dddffc8763e04a9a42de3199672866e089b8f1cb01250b6826a7e3a"
+    }
+  ],
+  "excluded_archive_files": [
+    "context-lab/README.md"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "The original MIT `LICENSE` is preserved byte-for-byte."
+}

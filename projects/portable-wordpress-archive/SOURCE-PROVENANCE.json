@@ -1,0 +1,161 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "portable-wordpress-archive",
+  "articles": [
+    {
+      "post_id": 865,
+      "title": "Archive WordPress as a Portable Offline Website with Python",
+      "url": "https://linuxsme.com/2026/12/17/archive-wordpress-portable-offline-website-python/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/16/wordpress-portable-archive-v1/portable-wordpress-archive-v1.0.zip",
+    "bytes": 51487,
+    "sha256": "ee0a6b83f28c77b7d783c19a0defd03554a2f7555e8937488c1779858b175a58",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "archive_common.py",
+      "archive_path": "portable-wordpress-archive/archive_common.py",
+      "bytes": 7021,
+      "sha256": "5de020ec012e72ee12bdab82c225bd3566cd17a44b078c7689c9d0b0952e1c04"
+    },
+    {
+      "path": "archive_assets.py",
+      "archive_path": "portable-wordpress-archive/archive_assets.py",
+      "bytes": 6276,
+      "sha256": "b1bf4b62b7fbd877ea9b5853e6224f179d28b28dffe8f3d7261bc78833aea0ef"
+    },
+    {
+      "path": "archive_html.py",
+      "archive_path": "portable-wordpress-archive/archive_html.py",
+      "bytes": 7328,
+      "sha256": "9174387ce39372a488705e28cc069909b8c09dc50e1c2b0f8f4fe2dede8d4d42"
+    },
+    {
+      "path": "archive_verify.py",
+      "archive_path": "portable-wordpress-archive/archive_verify.py",
+      "bytes": 4714,
+      "sha256": "456c6ecaaee94c2c5199a3cd814d67b7d1135df7eaa2b429f45f0991298b1f79"
+    },
+    {
+      "path": "archive_builder.py",
+      "archive_path": "portable-wordpress-archive/archive_builder.py",
+      "bytes": 13478,
+      "sha256": "296bf3a43f72c9c0153ee61231f00e8901b11908e7a23bab36eb6371327550ae"
+    },
+    {
+      "path": "archive_monitor.py",
+      "archive_path": "portable-wordpress-archive/archive_monitor.py",
+      "bytes": 19047,
+      "sha256": "1e702695e7ebc65c1cf45fd0d23a9fbd94111b422a1edb01d3e095915bed9aee"
+    },
+    {
+      "path": "archive_videos.py",
+      "archive_path": "portable-wordpress-archive/archive_videos.py",
+      "bytes": 1691,
+      "sha256": "7bda479fdae84fc49d7e180bd5b0239837fea2c1e2f528e67c0cb74f7ceefcf8"
+    },
+    {
+      "path": "run_task.py",
+      "archive_path": "portable-wordpress-archive/run_task.py",
+      "bytes": 2350,
+      "sha256": "6ea82c632ed1d2e3eaded2d2cd48b8b42d9a963caa173b0110726a29ba5bb82b"
+    },
+    {
+      "path": "verify_browser.py",
+      "archive_path": "portable-wordpress-archive/verify_browser.py",
+      "bytes": 6801,
+      "sha256": "cc8c4f081c3736db28eb64dcb15066cbec731b1352e7dfd21ef89b5b5bff499d"
+    },
+    {
+      "path": "init_config.py",
+      "archive_path": "portable-wordpress-archive/init_config.py",
+      "bytes": 1616,
+      "sha256": "632898c6a6c31907f02431e9ca2457729dd66c8a550d3243854d980a26ae093f"
+    },
+    {
+      "path": "verify_restore.py",
+      "archive_path": "portable-wordpress-archive/verify_restore.py",
+      "bytes": 2321,
+      "sha256": "5956d55b5b564def220d4339e9dfec64314dd11e137d64fb2a107798a08bfefd"
+    },
+    {
+      "path": "site.css",
+      "archive_path": "portable-wordpress-archive/site.css",
+      "bytes": 1335,
+      "sha256": "b295e63aa5e958b0f5f1e375026f5e745d2a15157a48f53adfa09d82ea2f0711"
+    },
+    {
+      "path": "search.js",
+      "archive_path": "portable-wordpress-archive/search.js",
+      "bytes": 2095,
+      "sha256": "6e09514b74657490497568a2ba9ebd25d1b8961df68a0b020e980bd1295d9aac"
+    },
+    {
+      "path": "ARCHIVE-README.txt",
+      "archive_path": "portable-wordpress-archive/ARCHIVE-README.txt",
+      "bytes": 658,
+      "sha256": "4ca375e5a77f46b3744a2389b3bbbda959694b2c5b548ca8f71958b394a55645"
+    },
+    {
+      "path": "requirements.txt",
+      "archive_path": "portable-wordpress-archive/requirements.txt",
+      "bytes": 67,
+      "sha256": "9d9e20c33a721af0eac790b46461a33d19e9cd7a9b7fe9c764f3e58a1b4301c5"
+    },
+    {
+      "path": "videos.json",
+      "archive_path": "portable-wordpress-archive/videos.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "install-weekly-task.ps1",
+      "archive_path": "portable-wordpress-archive/install-weekly-task.ps1",
+      "bytes": 2520,
+      "sha256": "83137c35cf7ef76fbdc4bd4c040ac117c2eea84819439075ce04d5147a0ea955"
+    },
+    {
+      "path": "test_archive.py",
+      "archive_path": "portable-wordpress-archive/test_archive.py",
+      "bytes": 9235,
+      "sha256": "f7ec107193bfa9b5da513add0723228047655a9235db68c9d9ab7866e8fe27e7"
+    },
+    {
+      "path": "test_improvements.py",
+      "archive_path": "portable-wordpress-archive/test_improvements.py",
+      "bytes": 14177,
+      "sha256": "3c6a897ba12458311006c5c5e509d7b107692d5dfd1a06b3da67aee11cc76b4a"
+    },
+    {
+      "path": "test_public_release.py",
+      "archive_path": "portable-wordpress-archive/test_public_release.py",
+      "bytes": 3956,
+      "sha256": "96f67fc314b27d500fd09ae7f01318d8a3d95aa15db64ed1c2f0e9a34ae74fa4"
+    },
+    {
+      "path": "run_tests.py",
+      "archive_path": "portable-wordpress-archive/run_tests.py",
+      "bytes": 625,
+      "sha256": "113eec3dc0c8ac4b9444660b8e7186f9ebbb7fb35bff60f9126b501915f28b7c"
+    }
+  ],
+  "excluded_archive_files": [
+    "portable-wordpress-archive/README.md",
+    "portable-wordpress-archive/SOURCE-MANIFEST.json"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "The source ZIP contains no license file. This import supplies no invented license or additional redistribution grant."
+}

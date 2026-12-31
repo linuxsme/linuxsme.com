@@ -1,0 +1,7 @@
+SYNTHETIC EXAMPLE ONLY - not a real Linux session
+example.invalid$ systemctl status nginx
+nginx.service - illustrative service
+Active: failed (Result: exit-code)
+nginx: [emerg] open() "/var/log/nginx/error.log" failed (13: Permission denied)
+example.invalid$ printf 'sample complete\n'
+sample complete

@@ -1,0 +1,77 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "wpstats-local",
+  "articles": [
+    {
+      "post_id": 578,
+      "title": "Daily WordPress Traffic Reports with Python and Windows Task Scheduler",
+      "url": "https://linuxsme.com/2026/12/09/daily-wordpress-traffic-reports-python-windows-task-scheduler/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/09/wordpress-daily-traffic-v1/wpstats-local-v1.zip",
+    "bytes": 19669,
+    "sha256": "e0081d9b7efe85f9693bcdcf4623b21053473bb4b27ae6ae6b5f6af493154c1f",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "traffic_report.py",
+      "archive_path": "wpstats-local/traffic_report.py",
+      "bytes": 17673,
+      "sha256": "f8a9f6a73cee59fc533b7ec3c0805eba2c656cd56f55a48fc350089dcbc88da7"
+    },
+    {
+      "path": "login_wordpress.py",
+      "archive_path": "wpstats-local/login_wordpress.py",
+      "bytes": 11891,
+      "sha256": "bf981ea184d8a9907d71883d3abbd4183d57e2ccb540bf2fe3f012bf55c1620d"
+    },
+    {
+      "path": "windows_credentials.py",
+      "archive_path": "wpstats-local/windows_credentials.py",
+      "bytes": 4028,
+      "sha256": "81efbbccb8ebbd2d32efeda450f5bac5b627b64224de8b8e10cbe54775948aca"
+    },
+    {
+      "path": "install_schedule.py",
+      "archive_path": "wpstats-local/install_schedule.py",
+      "bytes": 4314,
+      "sha256": "a0b5ae718dd80c3b9891e24179a7546b19e12d312777db1079225ed675bdde8d"
+    },
+    {
+      "path": "settings.py",
+      "archive_path": "wpstats-local/settings.py",
+      "bytes": 910,
+      "sha256": "1c8b85113ede00d8125f484b9011d107a94cb87aa35e7977df7203b7c81d5bb8"
+    },
+    {
+      "path": "config.example.json",
+      "archive_path": "wpstats-local/config.example.json",
+      "bytes": 52,
+      "sha256": "35d55afef517211b4859e70ffffb41f352d898c68a940e02129e1046cdc5d80a"
+    },
+    {
+      "path": "LICENSE",
+      "archive_path": "wpstats-local/LICENSE",
+      "bytes": 1086,
+      "sha256": "3be0471d7ecbe7b2dddc663e4285dd15ee0e22e5edb46c6e194af705c150c8e6"
+    }
+  ],
+  "excluded_archive_files": [
+    "wpstats-local/.gitignore",
+    "wpstats-local/README.md"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "The original MIT `LICENSE` is preserved byte-for-byte."
+}

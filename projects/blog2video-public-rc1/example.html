@@ -1,0 +1,4 @@
+<!doctype html><html><head><title>LinuxSME demo</title></head><body><article><h1>Safe Linux Disk-Space Diagnostics</h1><div class="entry-content"><h2>Check the filesystem</h2><p>Start with read-only checks. Find the filesystem that is actually full before cleanup. This is a synthetic demonstration, not a live outage.</p><pre><code>df -hT
+findmnt -T /var/log
+sudo du -xhd1 /var/log
+</code></pre><h2>Verify and document</h2><p>Record before and after usage. Preserve evidence and confirm application health.</p></div></article></body></html>

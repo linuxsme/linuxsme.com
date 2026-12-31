@@ -1,0 +1,23 @@
+﻿{
+  "schema_version": 1,
+  "job_key": "post-42",
+  "source_url": "https://example.com/tutorial/",
+  "video_path": "C:\\Videos\\accepted\\final_video.mp4",
+  "video_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "title": "Your accurate, reviewed video title",
+  "description": "Full guide: https://example.com/tutorial/\n\nExplain what this video actually covers, its prerequisites and limitations. Disclose generated narration where applicable.",
+  "tags": ["Python", "YouTube upload"],
+  "visibility": "public",
+  "metadata_reviewed": false,
+  "superseded": false,
+  "made_for_kids": false,
+  "contains_synthetic_media": true,
+  "acceptance": {
+    "video_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "duration_seconds": 900,
+    "full_decode_passed": false,
+    "source_preservation_passed": false,
+    "narration_coverage_passed": false
+  },
+  "chapters": []
+}

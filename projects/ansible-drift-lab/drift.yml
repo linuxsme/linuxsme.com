@@ -1,0 +1,56 @@
+---
+- name: Check one disposable configuration file without remediation
+  hosts: drift_lab
+  gather_facts: false
+  become: false
+  tasks:
+    - name: Require an explicitly local sandbox
+      ansible.builtin.assert:
+        that:
+          - inventory_hostname == 'localhost'
+          - ansible_connection | default('') == 'local'
+          - drift_root is defined
+          - drift_root is string
+          - drift_root is match('^/tmp/linuxsme-drift[.][A-Za-z0-9_-]+$')
+          - expected_sha256 is defined
+          - expected_sha256 is string
+          - expected_sha256 is match('^[0-9a-f]{64}$')
+        fail_msg: Invalid sandbox or baseline; refusing this check.
+
+    - name: Inspect the sandbox root without following a symlink
+      ansible.builtin.stat:
+        path: "{{ drift_root }}"
+        follow: false
+        get_checksum: false
+        get_mime: false
+        get_attributes: false
+      register: root_info
+
+    - name: Require a real sandbox directory
+      ansible.builtin.assert:
+        that:
+          - root_info.stat.exists | default(false)
+          - root_info.stat.isdir | default(false)
+          - not (root_info.stat.islnk | default(false))
+        fail_msg: Sandbox is missing, not a directory, or a symlink.
+
+    - name: Inspect only the named fixture
+      ansible.builtin.stat:
+        path: "{{ drift_root }}/app.conf"
+        follow: false
+        checksum_algorithm: sha256
+        get_checksum: true
+        get_mime: false
+        get_attributes: false
+      register: config_info
+
+    - name: Compare type, content checksum and exact mode
+      ansible.builtin.assert:
+        that:
+          - config_info.stat.exists | default(false)
+          - config_info.stat.isreg | default(false)
+          - not (config_info.stat.islnk | default(false))
+          - config_info.stat.checksum | default('') == expected_sha256
+          - config_info.stat.mode | default('') == '0640'
+        fail_msg: Drift or an unavailable observation; inspect evidence before repair.
+        success_msg: This fixture matches the declared type, SHA-256 and mode.

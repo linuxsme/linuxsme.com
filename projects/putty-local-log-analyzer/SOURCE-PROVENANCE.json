@@ -1,0 +1,87 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "putty-local-log-analyzer",
+  "articles": [
+    {
+      "post_id": 727,
+      "title": "PuTTY Logging on Windows 11: Analyze Linux Sessions with Local AI",
+      "url": "https://linuxsme.com/2026/12/10/putty-session-logging-windows-11-local-ai-log-analysis/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/putty-local-log-analyzer-v1/LinuxSME-Putty-Local-Log-Analyzer-v1.0.0-source.zip",
+    "bytes": 45798,
+    "sha256": "8f9a736e7702956f421d598dccfca350f94769182c59d4e0402079d231156722",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "app.py",
+      "archive_path": "app.py",
+      "bytes": 10775,
+      "sha256": "4877e6f06288b25ea62e0c8f0bcd0b9f6352261926244a9b0685f46f4075e20c"
+    },
+    {
+      "path": "log_core.py",
+      "archive_path": "log_core.py",
+      "bytes": 13108,
+      "sha256": "de17b3a43ed061035301c0f89c516ce9ec6ec615dc9eff7b213fca80329f9ed9"
+    },
+    {
+      "path": "putty_logging.py",
+      "archive_path": "putty_logging.py",
+      "bytes": 7142,
+      "sha256": "9182be5c7701abeabbadb8d9995bef1de5de64035b4d5c0b6188734ec4836a5c"
+    },
+    {
+      "path": "network_policy.py",
+      "archive_path": "network_policy.py",
+      "bytes": 1806,
+      "sha256": "1b3c4b1a5dfdee8c214a2b66b1079db52c67123e96c2d3313a1c9cba137f1310"
+    },
+    {
+      "path": "test_offline.py",
+      "archive_path": "test_offline.py",
+      "bytes": 8620,
+      "sha256": "af328b36b0410e1e34504da95e82fbed63dd2b79f96adde1b2d7a9e5622496ba"
+    },
+    {
+      "path": "LICENSE",
+      "archive_path": "LICENSE",
+      "bytes": 1064,
+      "sha256": "22a8dcf03790e09bb258e913f155ecf867444876005eb1dc3b68ff2d09023ef6"
+    },
+    {
+      "path": "synthetic-example.log",
+      "archive_path": "synthetic-example.log",
+      "bytes": 301,
+      "sha256": "7602cdd207a557ccf1dc8db275f9fa98cb1151409e09bc9dd7c59292a00101de"
+    }
+  ],
+  "excluded_archive_files": [
+    "README.md",
+    "SHA256SUMS.txt",
+    "TEST_RESULTS.txt",
+    "VALIDATION_STATUS.md",
+    "docs/01-architecture.svg",
+    "docs/02-logging-setup.svg",
+    "docs/03-analysis-workflow.svg",
+    "docs/04-evidence-budget.svg",
+    "docs/05-safety-boundaries.svg",
+    "docs/GUIDE.html",
+    "docs/GUIDE.md",
+    "offline-test-results.json"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "The original MIT `LICENSE` is retained byte-for-byte."
+}

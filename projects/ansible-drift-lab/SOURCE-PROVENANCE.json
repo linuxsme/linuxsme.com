@@ -1,0 +1,64 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "ansible-drift-lab",
+  "articles": [
+    {
+      "post_id": 922,
+      "title": "Ansible Configuration Drift Checks: A Read-Only Playbook Lab",
+      "url": "https://linuxsme.com/2026/12/30/ansible-configuration-drift-checks-read-only-playbook-lab/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/30/ansible-drift-v1/ansible-drift-lab-v1.zip",
+    "bytes": 4558,
+    "sha256": "f91b7c47191197d55a3c2ca7af343b27b10935027058e6c0404e2e34de2e5eb9",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "drift.yml",
+      "archive_path": "ansible-drift-lab/drift.yml",
+      "bytes": 2143,
+      "sha256": "231f73537ff7f076a16c0e5ef3cd79526beaaf70e0877f7ca61506b7850f73b9"
+    },
+    {
+      "path": "inventory.ini",
+      "archive_path": "ansible-drift-lab/inventory.ini",
+      "bytes": 49,
+      "sha256": "78dd687aed719c4b7560ae0738a6b991552fc63feb066daaceefb12c53b5e881"
+    },
+    {
+      "path": "prepare_lab.py",
+      "archive_path": "ansible-drift-lab/prepare_lab.py",
+      "bytes": 1046,
+      "sha256": "4fa18f16184330a6d98b432ce63e745c2c88153a101cc039e72003c6a3611561"
+    },
+    {
+      "path": "requirements-test.txt",
+      "archive_path": "ansible-drift-lab/requirements-test.txt",
+      "bytes": 30,
+      "sha256": "0185670a6ee556cb7520a6ffb14b8965ad2d24da476186001467f4c26783b6e8"
+    },
+    {
+      "path": "test_contract.py",
+      "archive_path": "ansible-drift-lab/test_contract.py",
+      "bytes": 4946,
+      "sha256": "daa911d5d89103ec7636247fb9779b0332810eefc4ec134df32b0a07aba938d1"
+    }
+  ],
+  "excluded_archive_files": [
+    "ansible-drift-lab/README.md"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "The source ZIP supplies no license file. No new license or additional reuse rights are asserted."
+}

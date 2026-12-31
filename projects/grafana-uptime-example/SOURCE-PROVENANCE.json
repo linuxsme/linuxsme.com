@@ -1,0 +1,40 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "grafana-uptime-example",
+  "articles": [
+    {
+      "post_id": 871,
+      "title": "Free Website Uptime Monitoring with Grafana Cloud: Beginner’s Guide",
+      "url": "https://linuxsme.com/2026/12/17/free-website-uptime-monitoring-grafana-cloud/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/17/grafana-global-uptime-v1/grafana-uptime-example-v1.zip",
+    "bytes": 2508,
+    "sha256": "9745845526216650e6fa6a47dd73f91d17f360b2c52c8ee07f2d3f9c91345a17",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "main.tf.json",
+      "archive_path": "grafana-uptime-example/main.tf.json",
+      "bytes": 3458,
+      "sha256": "3d83b4b9da8e910209669e5f3cf0a3e36352441d4d732fd952bd7c38737ea9e9"
+    }
+  ],
+  "excluded_archive_files": [
+    "grafana-uptime-example/README.md"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "No license is supplied in the original source ZIP; no license or added reuse permission is invented."
+}

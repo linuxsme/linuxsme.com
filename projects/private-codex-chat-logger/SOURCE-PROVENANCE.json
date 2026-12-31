@@ -1,0 +1,58 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "private-codex-chat-logger",
+  "articles": [
+    {
+      "post_id": 859,
+      "title": "Automatically Save Original VS Code Codex Chats on Windows: A Private Daily Logger",
+      "url": "https://linuxsme.com/2026/12/16/save-original-vscode-codex-chats-windows-daily-logger/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/16/logger-ovm-oci-v1/linuxsme-codex-chat-logger-v1.zip",
+    "bytes": 11673,
+    "sha256": "e1753ddb6921d00b1d3c9f8331baf54dda33d314a4ef5b81add5ed6cefcb9632",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "logger.py",
+      "archive_path": "linuxsme-codex-chat-logger/logger.py",
+      "bytes": 16147,
+      "sha256": "e2282ad5e61b7e94195e680e41a2e155819a66eca2254da63d219eca2f3211cb"
+    },
+    {
+      "path": "test_logger.py",
+      "archive_path": "linuxsme-codex-chat-logger/test_logger.py",
+      "bytes": 6097,
+      "sha256": "d18f11e5a3accb3bfe74bef70ea43dec23bc2760808cd75213f6f813ee4d95bd"
+    },
+    {
+      "path": "verify_archive.py",
+      "archive_path": "linuxsme-codex-chat-logger/verify_archive.py",
+      "bytes": 2570,
+      "sha256": "554bf5c603eea839b935f0829a248b671f2aed68ef965844a97b1b0f1690da51"
+    },
+    {
+      "path": "install-task.ps1",
+      "archive_path": "linuxsme-codex-chat-logger/install-task.ps1",
+      "bytes": 2702,
+      "sha256": "28edd229bdb68c4f803a471d20a6b359096b13ed7253e8f38ab63604f91dfb74"
+    }
+  ],
+  "excluded_archive_files": [
+    "linuxsme-codex-chat-logger/README.md"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "No license file is supplied in the source ZIP. No new license or additional reuse permission is asserted here."
+}

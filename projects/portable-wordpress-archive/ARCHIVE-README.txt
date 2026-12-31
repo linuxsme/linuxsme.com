@@ -1,0 +1,3 @@
+PORTABLE PUBLIC-CONTENT ARCHIVE
+Extract the complete ZIP. Open site/index.html. Keep the entire site folder and assets together. No Python, WordPress or database is required to read the files. Search uses local JavaScript; reference links require Internet. Forms/comments/accounts/theme/plugins are not preserved. Source article code is data, not executed. This is not a WordPress database restoration backup.
+Snapshots use noindex/nofollow by default; this is not access control. Review licenses/privacy/indexing and hosting before publishing a mirror. Hashes detect corruption, not trusted authorship. No perpetual-availability or cloud-sync guarantee.

@@ -1,0 +1,115 @@
+{
+  "repository": "linuxsme/linuxsme.com",
+  "project": "sunday-python-labs",
+  "articles": [
+    {
+      "post_id": 669,
+      "title": "Python Cron Inventory: Find Repeated Job Commands",
+      "url": "https://linuxsme.com/2026/12/13/python-cron-inventory-repeated-job-commands/"
+    },
+    {
+      "post_id": 670,
+      "title": "Redact Secrets Before Sending Logs to an LLM",
+      "url": "https://linuxsme.com/2026/12/13/redact-secrets-linux-logs-before-llm/"
+    },
+    {
+      "post_id": 674,
+      "title": "Python Disk Growth Report: Avoid False Forecasts",
+      "url": "https://linuxsme.com/2026/12/27/python-disk-growth-report-observation-limits/"
+    },
+    {
+      "post_id": 675,
+      "title": "Validate LLM Citation IDs Before Displaying Answers",
+      "url": "https://linuxsme.com/2026/12/27/validate-llm-citation-ids-answer-boundary/"
+    }
+  ],
+  "source_archive": {
+    "url": "https://filestore.hometunnel.org/posts/2026/12/sunday-queue-v1/sunday-labs-v1.zip",
+    "bytes": 8771,
+    "sha256": "63533aa07a8038256156f38d1a27f6dbfb4acf5e43a88bff0b57b10d9bea5e6d",
+    "http_status": 200
+  },
+  "included_source": [
+    {
+      "path": "cron_inventory.py",
+      "archive_path": "sunday-labs/cron_inventory.py",
+      "bytes": 1454,
+      "sha256": "37031f4c4513dc323c81272389e3773244645703248e4104b94ba7fdb4998844"
+    },
+    {
+      "path": "redact_demo.py",
+      "archive_path": "sunday-labs/redact_demo.py",
+      "bytes": 445,
+      "sha256": "4d3a1cc18d8e3c3458610f1f5d7376e138150fecd3d2c6e71b61804cd327e914"
+    },
+    {
+      "path": "growth_report.py",
+      "archive_path": "sunday-labs/growth_report.py",
+      "bytes": 1426,
+      "sha256": "1bce38762005950c3b6f8c30154d15ee105ebb043390f8a5fedbaa82d40609d4"
+    },
+    {
+      "path": "citation_gate.py",
+      "archive_path": "sunday-labs/citation_gate.py",
+      "bytes": 1074,
+      "sha256": "c4112b41eb06f14e2b70671a81a95fe05725aab49354d44a9f8a41e26ff6cf4d"
+    },
+    {
+      "path": "cidr_audit.py",
+      "archive_path": "sunday-labs/cidr_audit.py",
+      "bytes": 1324,
+      "sha256": "7c19845df32585e19a0237981195d762e915b8bc69e0ed5c156adb57402d4cc9"
+    },
+    {
+      "path": "conflict_register.py",
+      "archive_path": "sunday-labs/conflict_register.py",
+      "bytes": 981,
+      "sha256": "ee9ecd46abc98bc97199b87347f53eca43e7e0f897bf252a51c243b105b28065"
+    },
+    {
+      "path": "cache_lab.py",
+      "archive_path": "sunday-labs/cache_lab.py",
+      "bytes": 969,
+      "sha256": "dd8f63c92dba9407a7e19e6bc6703ef6b194166a716753aed7483409e62760c3"
+    },
+    {
+      "path": "health_probe.py",
+      "archive_path": "sunday-labs/health_probe.py",
+      "bytes": 1197,
+      "sha256": "029cac82b91c01f6c3faea5c17a7dea6baab5887c04b4b84b3c2bdf52ba38562"
+    },
+    {
+      "path": "outcome_event.py",
+      "archive_path": "sunday-labs/outcome_event.py",
+      "bytes": 823,
+      "sha256": "5dbfc8cd0d440f4e18ca897c401595b8a1da2dcfa4a0b6402e9f6309afcc19a7"
+    },
+    {
+      "path": "shutdown_lab.py",
+      "archive_path": "sunday-labs/shutdown_lab.py",
+      "bytes": 556,
+      "sha256": "a522fa6b11c75488c25c3212a72cd8dee8d8ef6c353a7cb0eac22f7e196e0dcb"
+    },
+    {
+      "path": "test_sunday_labs.py",
+      "archive_path": "sunday-labs/test_sunday_labs.py",
+      "bytes": 7420,
+      "sha256": "e239236f07ec8be8b11bc3ab50c80c1df961b73d94b345a5c2c5dd6089e59474"
+    }
+  ],
+  "excluded_archive_files": [
+    "sunday-labs/LABS_README.md"
+  ],
+  "source_bytes_modified": false,
+  "article_body_republished": false,
+  "documentation": "Original repository-specific README; archive prose docs and historical test receipts omitted.",
+  "verification": {
+    "archive_sha256": "passed",
+    "source_sha256": "passed",
+    "python_ast": "passed",
+    "runtime_tests": "not run",
+    "live_integration": "not run",
+    "token_or_private_data_export": false
+  },
+  "license_note": "The source ZIP supplies no license file. This import does not invent a license or grant additional reuse rights; ask the maintainer before redistribution beyond applicable rights."
+}
