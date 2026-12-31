@@ -166,4 +166,4 @@ Complete index of **123 published tutorials and project guides** from [linuxsme.
 - [LinuxSME Break Reminder](https://github.com/linuxsme/linuxsme-break-reminder) - portable Windows 11 57/17 break reminder
 - [YouTube channel](https://www.youtube.com/@linuxsme)
 
-> This index is generated from the public LinuxSME WordPress API. All links were verified HTTP 200 and contain no query strings (checked 2026-12-31).
+> This index is generated automatically from the public LinuxSME WordPress API. Links use clean, query-free WordPress permalinks and are refreshed every Sunday.
