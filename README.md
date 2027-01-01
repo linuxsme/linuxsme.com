@@ -4,7 +4,7 @@
 
 **Linux. Cloud. Automation. AI.**
 
-Complete index of **124 published tutorials and project guides** from [linuxsme.com](https://linuxsme.com/).
+Complete index of **127 published tutorials and project guides** from [linuxsme.com](https://linuxsme.com/).
 
 [![Website](https://img.shields.io/badge/Website-linuxsme.com-0ea5e9.svg)](https://linuxsme.com/)
 [![YouTube](https://img.shields.io/badge/YouTube-@linuxsme-ff0000.svg)](https://www.youtube.com/@linuxsme)
@@ -17,8 +17,8 @@ Complete index of **124 published tutorials and project guides** from [linuxsme.
 - [Linux & System Administration](#linux--system-administration) - 32 posts
 - [Cloud & DevOps](#cloud--devops) - 16 posts
 - [Automation & Python](#automation--python) - 18 posts
-- [AI Engineering](#ai-engineering) - 38 posts
-- [Projects & Learning Journal](#projects--learning-journal) - 20 posts
+- [AI Engineering](#ai-engineering) - 40 posts
+- [Projects & Learning Journal](#projects--learning-journal) - 21 posts
 
 ---
 
@@ -99,6 +99,8 @@ Complete index of **124 published tutorials and project guides** from [linuxsme.
 
 ## AI Engineering
 
+- [LPU Viva Builder: Generate MCA Questions and Study PDFs](https://linuxsme.com/2027/01/01/lpu-online-mca-viva-questions-question-bank-subject-codes/) - 2027-01-01
+- [Codex Large-Project Context: Keep Instructions Without Slow Prompts](https://linuxsme.com/2027/01/01/codex-large-project-context-instructions-performance/) - 2027-01-01
 - [Alone and loneliness](https://linuxsme.com/2026/12/30/alone-and-loneliness/) - 2026-12-30
 - [Validate LLM Citation IDs Before Displaying Answers](https://linuxsme.com/2026/12/27/validate-llm-citation-ids-answer-boundary/) - 2026-12-27
 - [Context Engineering Part 13: Evaluate Retrieval Quality and Safety Regressions](https://linuxsme.com/2026/12/24/context-engineering-retrieval-evaluation-safety-regressions-part-13/) - 2026-12-24
@@ -140,6 +142,7 @@ Complete index of **124 published tutorials and project guides** from [linuxsme.
 
 ## Projects & Learning Journal
 
+- [Back Up and Restore Codex on a New Windows Laptop: Skills, Tasks and Stable Paths](https://linuxsme.com/2027/01/01/codex-new-windows-laptop-backup-restore-skills-tasks/) - 2027-01-01
 - [Break Reminder for Windows 11: Build a 57/17 Tray App in C#](https://linuxsme.com/2026/12/31/windows-11-break-reminder-57-17-csharp-tray-app/) - 2026-12-31
 - [Linux Permission Lab: Why Readable Files Still Fail](https://linuxsme.com/2026/12/27/linux-permission-lab-directory-traversal/) - 2026-12-27
 - [blog2video: Convert Technical Blog Posts into 1080p Tutorials with Python](https://linuxsme.com/2026/12/14/blog2video-python-blog-to-video-tutorial/) - 2026-12-14
